@@ -1,0 +1,2 @@
+# No external dependencies required!
+# procrastibuild uses only Python standard library.

@@ -1,0 +1,15 @@
+[project]
+name = "procrastibuild"
+version = "1.0.0"
+description = "The ultimate look-busy tool — convincing fake build output for when your boss walks by"
+authors = [{name = "Ramkrishna", email = "ramkrishna3245@users.noreply.github.com"}]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.8"
+
+[project.scripts]
+procrastibuild = "procrastibuild.builder:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
